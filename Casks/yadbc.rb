@@ -1,6 +1,6 @@
 cask "yadbc" do
-  version "0.1.0"
-  sha256 "df6fd9b8a284a1703650c3f271e54435b1930ecc7d39f0da888ab490ddc52821"
+  version "1.0.0"
+  sha256 "a5ba429b94446778900fc4464fb049cc09ce6caf8f20f295ed1fe36a10f24b8e"
 
   url "https://github.com/bretanac93/yadbc/releases/download/v#{version}/yadbc-macos-universal.zip"
   name "yadbc"
@@ -13,7 +13,7 @@ cask "yadbc" do
   binary "#{appdir}/yadbc.app/Contents/MacOS/yadbc-mcp"
 
   # The app isn't notarized (no Apple Developer ID yet), so Gatekeeper would
-  # refuse to open it. ponytail: drop this once releases are signed.
+  # refuse to open it.
   postflight do
     system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/yadbc.app"]
   end
