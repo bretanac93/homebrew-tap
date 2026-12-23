@@ -1,6 +1,6 @@
 cask "yadbc" do
-  version "1.3.1"
-  sha256 "4372dea47f8a4d56544b594504180cc7eb674e8150164c04bcc5a7274c92595b"
+  version "1.4.0"
+  sha256 "f6d9a546f82839c46715bc86829a3f81d34477461a548e34418401ce0a0f18d3"
 
   url "https://github.com/bretanac93/yadbc/releases/download/v#{version}/yadbc-macos-universal.zip"
   name "yadbc"
